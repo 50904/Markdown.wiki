@@ -43,4 +43,4 @@ CREATE DATABASE testaus
     CONNECTION LIMIT = -1
     IS_TEMPLATE = False;
  ```
-> :bulb: Jos Query Editor painike ei aktivoidu, valitse tietokannaksi `postgres`, jolloin painike aktivoituu ja kopioi edellisen skriptin editorin
+> :bulb: Jos Query Editor painike ei aktivoidu, valitse tietokannaksi postgres, jolloin painike aktivoituu ja kopioi edellinen skripti editorin ikkunaan ja paina suorita-painiketta (kolmio).
