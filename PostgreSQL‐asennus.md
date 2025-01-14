@@ -1,14 +1,4 @@
-
 ```
-Installation Directory: C:\Program Files\PostgreSQL\17
-Server Installation Directory: C:\Program Files\PostgreSQL\17
-Data Directory: C:\Program Files\PostgreSQL\17\data
-Database Port: 5433
-Database Superuser: postgresPostgreSQL‐asennus
-Mika Vainio edited this page 3 hours ago · [2 revisions](https://github.com/TiViOpetus/Markdown/wiki/PostgreSQL%E2%80%90asennus/_history)
-Asetukset
-Palvelimella on seuraavat asetukset:
-
 Installation Directory: C:\Program Files\PostgreSQL\17
 Server Installation Directory: C:\Program Files\PostgreSQL\17
 Data Directory: C:\Program Files\PostgreSQL\17\data
